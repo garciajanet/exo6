@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments & local tooling
+venv/
+.venv/
+env/
+ENV/
+.env
+.env.*
+pip-wheel-metadata/
+
+# Build / packaging artifacts
+*.egg-info/
+dist/
+build/
+
+# Notebooks & test caches
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage & log files
+.coverage
+coverage.xml
+htmlcov/
+*.log
+
+# OS cruft
+.DS_Store
+
+# Hugging Face cache (set HF_HOME outside repo when possible)
+.cache/huggingface/
